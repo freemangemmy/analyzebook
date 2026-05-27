@@ -1,0 +1,19 @@
+# Core
+click>=8.0
+rich>=13.0
+
+# Book parsing
+ebooklib>=0.18
+PyMuPDF>=1.23
+mobi>=0.3
+
+# Analysis
+nltk>=3.8
+textstat>=0.7
+jieba>=0.42
+wordcloud>=1.9
+matplotlib>=3.7
+
+# Utilities
+pydantic>=2.0
+jsonlines>=3.0
